@@ -58,6 +58,3 @@ Le système est divisé en deux parties indépendantes :
 - **Draw.io** : diagrammes (cas d'utilisation, organigrammes)
 
 
-
-- Sabrine Ellough
-
