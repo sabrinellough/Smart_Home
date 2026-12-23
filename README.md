@@ -1,4 +1,3 @@
-# Smart_Home
 # 🏠 Smart Home – Système domotique (ESP32 + Arduino UNO)
 
 Maquette de maison intelligente pilotée à distance : contrôle d'accès par badge RFID, éclairage automatique, porte de garage motorisée, ventilation selon la température et l'humidité, détection de fuite de gaz et supervision depuis une application mobile et un tableau de bord web (Blynk).
